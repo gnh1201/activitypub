@@ -172,5 +172,5 @@ Applications such as Misskey and Pleroma, which utilize the ActivityPub network,
 
 ## Contact me
 * ActivityPub [@gnh1201@catswords.social](https://catswords.social/@gnh1201)
-* abuse@catswords.net
+* oss@catswords.net
 * [Join Catswords on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
