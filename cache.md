@@ -267,6 +267,6 @@ A local server can be an alternative, but the cost of installing large-capacity 
 JuiceFS offers a useful foundation for operating with storage devices connected through such less conventional or less tightly integrated connections. It supports chunk-based data splitting, a metadata storage layer, and file-level caching. These characteristics are rooted in its design as a distributed file system for cloud environments. In practice, they can help maintain a reliable storage service even when using relatively inexpensive storage devices connected through less robust interfaces.
 
 ## Any questions?
-- abuse@catswords.net
+- oss@catswords.net
 - ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
 - [Join Catswords on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
