@@ -257,6 +257,15 @@ You can improve the speed of resolving a location by utilizing multiple CDNs on 
 ### NILFS2
 I had been using [NILFS2](https://nilfs.sourceforge.io/en/about_nilfs.html) for the cache (including all directories under `/var/cache`, such as the Nginx cache), but discontinued its use as of June 3, 2024, due to the garbage collection (`nilfs_cleanerd`) not functioning correctly.
 
+### JuiceFS
+I recently tested [JuiceFS](https://juicefs.com/) as a storage backend for Mastodon's cached data. Among the storage approaches I have tried so far, it appears to be the most suitable option. It provides flexible storage backends, mechanisms for handling I/O bottlenecks, and caching features designed to improve access performance.
+
+In real-world Mastodon deployments, S3-compatible object storage from cloud service providers is often used to expand the space available for Mastodon data. While this approach is convenient, it can lead to substantial ongoing costs.
+
+A local server can be an alternative, but the cost of installing large-capacity storage can also be a barrier. Connecting additional storage through a relatively loose connection, such as a USB port, may reduce the initial cost, but it also raises concerns about reliability.
+
+JuiceFS offers a useful foundation for operating with storage devices connected through such less conventional or less tightly integrated connections. It supports chunk-based data splitting, a metadata storage layer, and file-level caching. These characteristics are rooted in its design as a distributed file system for cloud environments. In practice, they can help maintain a reliable storage service even when using relatively inexpensive storage devices connected through less robust interfaces.
+
 ## Any questions?
 - abuse@catswords.net
 - ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
